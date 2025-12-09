@@ -1,0 +1,149 @@
+body{
+    font-family:'Poppins', sans-serif;
+    background: rgb(21, 39, 21);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.App-container{
+    backdrop-filter: blur(20px);
+    background: rgb(108, 108, 180);
+    border: 20px;
+    box-shadow: 0 10px 35px red;
+    padding: 35px;
+    width: 600px;
+    height: auto;
+    color: #fff;
+}
+
+h1{
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Input section************ */
+.input-group{
+    display: flex;
+    gap: 15px;
+}
+
+#todo-input{
+    flex: 1;
+    padding: 10px;
+    border: 0;
+    border-radius:15px;
+    outline: none;
+    font-size: 15px;
+    background: rgba(110, 46, 46, 0.2);
+    color: #fff;
+}
+
+#todo-input::placeholder{
+    color: rgba(232, 223, 223, 0.7);
+}
+
+#add-btn{
+    width: 50px;
+    border: none;
+    border-radius: 15px;
+    background: #2dc760;
+    background: linear-gradient(to right, #38f9d7, #43e97b);
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#add-btn:hover{
+    transform: scale(1.1);
+}
+
+
+/* ****  Todo list */
+
+#todo-list{
+    list-style: none;
+    margin-top: 25px;
+    padding: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.todo-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #e0d2d2;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.todo-item:hover {
+    background: #e1dada;
+}
+
+/************************************************ Footer **********************************/
+.footer-buttons {
+  margin-top: 15px;
+  text-align: center;
+}
+
+#clear-all {
+  width: 100%;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#clear-all:hover {
+  transform: scale(1.05);
+}
+
+/* Scrollbar */
+#todo-list::-webkit-scrollbar {
+  width: 6px;
+}
+#todo-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+}
+
+/**************************************************************************/
+.todo-text {
+  flex: 1;
+  cursor: pointer;
+  font-size: 15px;
+  color: #170404;
+  margin-right: 12px;
+  word-break: break-word;
+}
+
+.todo-text.completed {
+  text-decoration: line-through;
+  color: rgba(196, 185, 185, 0.6);
+}
+
+
+/* delete button */
+.delete-btn {
+  background: #ff5252;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  color: rgb(206, 202, 202);
+  cursor: pointer;
+  transition: transform .12s;
+}
+
+.delete-btn:hover {
+  background: #ff1a1a;
+}
